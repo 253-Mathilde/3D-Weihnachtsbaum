@@ -86,3 +86,13 @@ body {
 }
 .top    { transform: rotateX( 90deg) translateZ(10px); }
 .bottom { transform: rotateX(-90deg) translateZ(70px); }
+
+
+.tree{
+  position:absolute;
+  left:50%;
+  transform: translate(-50%, -50%);
+  bottom:10%;
+  margin:0;
+  
+}

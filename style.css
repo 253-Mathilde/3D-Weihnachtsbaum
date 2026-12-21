@@ -232,3 +232,22 @@ body > button {
   cursor: pointer;
   opacity:0;
 }
+
+
+
+#auto{
+  position:absolute;
+  bottom:0;
+  animation: mymove 20s infinite;
+}
+@keyframes mymove {
+    0% {
+    left: 0;
+  }
+  50% {
+    left: 100%;
+  }
+  100% {
+    left: 105%;    
+  }
+}
